@@ -1,4 +1,4 @@
-# ✔ Conventions
+## ✔ Conventions
 
 - [[Issue Convention]]
 - [[Code Convention]]
@@ -7,6 +7,6 @@
 - [[Code Review Convention]]
 - [[Project Directory Structure]]
 
-# 📄 Docs
+## 📄 Docs
 
 - [[Entity Relationship Diagram]]
